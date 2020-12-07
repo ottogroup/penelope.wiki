@@ -1,5 +1,3 @@
-# Overview 
-
 The provided API can handle both POST, PATCH and GET requests. They are used for different methods, though. 
 When creating new backups you have to use POST and include all backup specifications. Depending on what action you want 
 to carry out, you can make use of the following API request types:
